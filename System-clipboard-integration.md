@@ -1,2 +1,1 @@
-# System clipboard integration
-## Features and requirements
+# Features and requirements
