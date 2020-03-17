@@ -1,5 +1,5 @@
 # Basic configuration
-1. System clipboard integration
+1. [System clipboard integration](https://github.com/paltom/nvim-ide/wiki/System-clipboard-integration)
 2. Basic formatting
 3. Movements and switching windows, tabpages, buffers
 4. Searching
